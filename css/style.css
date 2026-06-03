@@ -516,3 +516,57 @@ h3 {
         text-align: center;
     }
 }
+
+/*m11 table*/
+
+.data-table { 
+    width: 100%; 
+    border-collapse: collapse; /*jarak antar sel dihilangkan*/ 
+    margin-top: 16px; 
+    min-width: 600px; /* Lebar batas mutlak */ 
+}
+
+.data-table caption{
+    text-align: left;
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-bottom: 14px;
+}
+
+ata-table th, 
+.data-table td { 
+    padding: 12px 16px; 
+    text-align: left; 
+    border-bottom: 1px solid #334155; /* Memberi garis bawah di setiap akhir barisan */ 
+}
+
+.data-table th{
+    background-color: red;
+    color: #f1f5f9; 
+    font-size: 0.85rem; 
+    font-weight: 600; 
+    text-transform: uppercase;
+    letter-spacing: 1px; 
+}
+
+.data-table td{
+    color: white; 
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+/*zebre stripes*/
+
+.data-table tbody tr:nth-child(even){
+    background-color: rgba(22, 70, 175, 0.1);
+}
+/* Hover*/ 
+.data-table tbody tr:hover { 
+    background-color: pink; 
+} 
+ 
+/*Responsif Mobile (Mengecilkan padding agar muat di HP) */ 
+@media (max-width: 768px) { 
+    .data-table { font-size: 0.8rem; } 
+    .data-table th, .data-table td { padding: 8px 10px; } 
+}
